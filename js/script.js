@@ -232,7 +232,7 @@
     whoami: function(){ return "harsh-vishwakarma — cybersecurity enthusiast & developer"; },
     about: function(){ return "DevOps Engineer – Cyber Security @ TCS. B.Sc. Computer Science (2025, CGPA: 8.1). Specialized in enterprise DAST, Veracode, and application security validation."; },
     skills: function(){ return "Cybersecurity: Application Security, Ethical Hacking, Penetration Testing, API Security Testing, Vulnerability Assessment, Network Security, DAST, SAST\nSecurity Tools: Burp Suite, Metasploit, Wireshark, Nmap, OWASP ZAP, FFUF, Amass, Subfinder, Veracode\nProgramming: Python, Bash, SQL, HTML, CSS, JavaScript\nFrameworks: Flask, Bootstrap, Selenium, MySQL, Firebase\nDevOps & Infra: Git, CI/CD, Linux, Cloud Security"; },
-    projects: function(){ return "1) Virus Detection Web Application — Flask + MySQL + VirusTotal API + Llama 3\n2) HarshOS — bare-metal x86_64 OS written in Rust\n3) StudyMate — offline AI study assistant (TensorFlow Lite)\n4) Nova — custom programming language + browser REPL\n5) AI social media publishing pipeline (Gemini API + platform APIs)\n6) mini_os.py — Python OS simulator (round-robin scheduler)\nType 'open projects' to view the full section, or 'cd projects' to browse them here."; },
+    projects: function(){ return "1) VirusGuard — Flask + MySQL + VirusTotal API + Llama 3 (Live: https://virusguard.up.railway.app/)\n2) HarshOS — bare-metal x86_64 OS written in Rust\n3) StudyMate — offline AI study assistant (TensorFlow Lite)\n4) Nova — custom programming language + browser REPL\n5) AI social media publishing pipeline (Gemini API + platform APIs)\n6) mini_os.py — Python OS simulator (round-robin scheduler)\nType 'open projects' to view the full section, or 'cd projects' to browse them here."; },
     experience: function(){ return "DevOps Engineer – Cyber Security @ TCS (Dec 2025–Present) · Cybersecurity Intern @ Acmegrade (Jan–Mar 2024) · B.Sc. Computer Science, Shankar Narayan College (2022–2025) · TryHackMe CTF practice · Accelerate Development with Antigravity (Google Cloud Security) · Ethical Hacker (Cisco) · Google AI Essentials V1 (Coursera) · Google Cybersecurity Professional Certificate V2 · Top 100, TCS HackQuest Season 9"; },
     contact: function(){ return "Email: vishwakarma.harsh.office@gmail.com\nGitHub: github.com/H4R5787\nLinkedIn: linkedin.com/in/harsh-vishwakarma-b88ab4410"; },
     clear: function(){ termOut.innerHTML=''; return null; }
@@ -250,7 +250,7 @@
       'projects': {
         type:'dir',
         children:{
-          'virus-detection-app.txt': { type:'file', content:"Virus Detection Web Application — Flask + MySQL + VirusTotal API + Llama 3. Featured." },
+          'virus-detection-app.txt': { type:'file', content:"VirusGuard (Virus Detection Web Application) — Flask + MySQL + VirusTotal API + Llama 3. Live: https://virusguard.up.railway.app/" },
           'harshos.txt': { type:'file', content:"HarshOS — bare-metal x86_64 OS written in Rust: VGA driver, IDT, memory allocator, PS/2 keyboard, virtual filesystem, shell. Featured." },
           'studymate.txt': { type:'file', content:"StudyMate — offline AI study assistant built with TensorFlow Lite." },
           'nova-lang.txt': { type:'file', content:"Nova — custom programming language, Python interpreter + browser-based React REPL." },

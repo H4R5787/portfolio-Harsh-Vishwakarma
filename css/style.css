@@ -1081,7 +1081,9 @@ nav.primary-nav a[aria-current="page"] {
 
 .project-card .cta-row {
   display: flex;
-  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
   margin-top: auto;
   padding-top: var(--space-2);
 }
@@ -1096,6 +1098,25 @@ nav.primary-nav a[aria-current="page"] {
 
 .project-card .cta-row a:hover {
   border-color: var(--accent-2);
+}
+
+.project-card .cta-row a.live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+}
+
+.project-card .cta-row a.live-link:hover {
+  border-color: var(--accent);
+}
+
+.project-card .cta-row a.live-link .live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
 }
 
 .project-card .cta-row .no-link {
