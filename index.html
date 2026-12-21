@@ -839,18 +839,21 @@
 
       <article class="card project-card">
         <div class="card-top">
-          <h3>HarshOS — Bare-Metal x86_64 OS</h3>
-          <span class="featured-tag">Ongoing</span>
+          <h3>HarshOS — Browser Desktop OS</h3>
+          <span class="featured-tag">0.1.0-alpha</span>
         </div>
         <dl class="paw">
-          <dt>Problem</dt><dd>Wanted to understand what an operating system actually does below the syscall layer, not just how to call one.</dd>
-          <dt>Approach</dt><dd>Wrote a freestanding kernel in Rust from boot up: a VGA text-mode driver, an IDT for interrupt handling, a physical memory allocator, a heap allocator, PS/2 keyboard input, a virtual filesystem, and an interactive shell on top.</dd>
-          <dt>Result</dt><dd>A bootable OS with real memory management and a usable shell, built without a libc or existing kernel to lean on.</dd>
+          <dt>Problem</dt><dd>Wanted to make an operating system architecture inspectable and interactive right in the browser, without needing QEMU or a local toolchain.</dd>
+          <dt>Approach</dt><dd>Built a React, TypeScript, and Tailwind CSS desktop runtime around a modular kernel port with a 10-phase boot sequence, bitmap frame allocator, free-list heap, round-robin scheduler, in-memory VFS, and POSIX-style shell (hsh) with 48 commands.</dd>
+          <dt>Result</dt><dd>A live, interactive desktop OS with a window manager, Spotlight launcher, and 12 built-in apps—including Terminal, Files, Text Editor, System Monitor, Browser, Paint Studio, and Arcade.</dd>
         </dl>
         <div class="chip-row">
-          <span class="chip">Rust</span><span class="chip">x86_64</span><span class="chip">Systems Programming</span><span class="chip">Memory Management</span>
+          <span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">OS Runtime</span>
         </div>
-        <div class="cta-row"><a href="https://github.com/H4R5787/HarshOS" target="_blank" rel="noopener">View on GitHub</a></div>
+        <div class="cta-row">
+          <a class="live-link" href="https://h4r5787.github.io/HarshOS_0.1.0-alpha/" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Live Demo</a>
+          <a href="https://github.com/H4R5787/HarshOS_0.1.0-alpha" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
       </article>
 
       <article class="card project-card">
@@ -870,18 +873,20 @@
 
       <article class="card project-card">
         <div class="card-top">
-          <h3>Nova — Custom Programming Language</h3>
-          <span class="featured-tag">Ongoing</span>
+          <h3>Listen Together</h3>
         </div>
         <dl class="paw">
-          <dt>Problem</dt><dd>Wanted a hands-on way to learn how interpreters actually resolve scope, rather than just reading about it.</dd>
-          <dt>Approach</dt><dd>Wrote a Python-based interpreter for a language of my own design, then a browser-based REPL in React so it's runnable without a local install; tracked down and fixed a scoping bug around variable reassignment inside loops.</dd>
-          <dt>Result</dt><dd>A working interpreter with an in-browser REPL and a scoping model that behaves correctly across loop iterations.</dd>
+          <dt>Problem</dt><dd>Listening to music together remotely usually drifts out of sync across listeners and lacks fair shared queue controls.</dd>
+          <dt>Approach</dt><dd>Built a full-stack TypeScript monorepo with React, Express, Socket.IO, PostgreSQL (Prisma), Redis, and the YouTube IFrame Player API—using NTP-style clock offset sync, Redis distributed locking, and FCFS, Take Turns, and Vote-to-Skip queue modes.</dd>
+          <dt>Result</dt><dd>Private invite-only listening rooms that stay synchronized within ~200&nbsp;ms, with live presence, room chat, floating reactions, and host transfer on leave.</dd>
         </dl>
         <div class="chip-row">
-          <span class="chip">Python</span><span class="chip">React</span><span class="chip">Language Design</span><span class="chip">Interpreters</span>
+          <span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Socket.IO</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">YouTube API</span>
         </div>
-        <div class="cta-row"><span class="no-link">Source available on request</span></div>
+        <div class="cta-row">
+          <a class="live-link" href="https://flga.up.railway.app/" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Live Demo</a>
+          <a href="https://github.com/H4R5787/Listen-Together" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
       </article>
 
       <article class="card project-card">

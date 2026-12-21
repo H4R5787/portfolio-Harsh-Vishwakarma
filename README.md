@@ -245,7 +245,7 @@ The terminal subsystem operates as a sandboxed REPL (Read-Eval-Print Loop) backe
 │   ├── virus-detection-app.txt
 │   ├── harshos.txt
 │   ├── studymate.txt
-│   ├── nova-lang.txt
+│   ├── listen-together.txt
 │   ├── social-pipeline.txt
 │   └── mini_os.txt
 └── certifications/
