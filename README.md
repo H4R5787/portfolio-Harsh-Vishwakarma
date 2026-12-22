@@ -62,7 +62,7 @@
 
 ## 🌟 Project Overview
 
-**portfolio-Harsh-Vishwakarma** is an enterprise-grade, zero-dependency, static personal portfolio and cybersecurity showcase built for **Harsh Vishwakarma** (DevOps Engineer in Cyber Security at Tata Consultancy Services).
+**portfolio-Harsh-Vishwakarma** is an enterprise-grade, zero-dependency, static personal portfolio and cybersecurity showcase built for **Harsh Vishwakarma** (Assistant Systems Engineer in Cyber Security at Tata Consultancy Services).
 
 Unlike conventional static resumes, this web platform demonstrates production-level engineering principles:
 1. **Separation of Concerns**: Fully decoupled architecture dividing semantic markup (`index.html`), structured design tokens and components (`css/style.css`), and modular event-driven application logic (`js/script.js`).
@@ -467,7 +467,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 ## 👨‍💻 Author & Connect
 
 **Harsh Vishwakarma**  
-*DevOps Engineer in Cyber Security @ Tata Consultancy Services (TCS)*  
+*Assistant Systems Engineer in Cyber Security @ Tata Consultancy Services (TCS)*  
 *Specialized in DAST, Veracode & Application Security Testing*
 
 - 🌐 **Portfolio**: [portfolio-Harsh-Vishwakarma](https://github.com/H4R5787/portfolio-Harsh-Vishwakarma)

@@ -175,7 +175,7 @@
     {t:'muted', s:'$ '}, {t:'cy', s:'cat focus.txt\n'},
     {t:'plain', s:'web app security · python automation\nflask · offensive security (CTF)\n\n'},
     {t:'muted', s:'$ '}, {t:'cy', s:'status\n'},
-    {t:'plain', s:'full-time devops engineer – cyber security @ tcs\n\n'},
+    {t:'plain', s:'full-time assistant systems engineer – cyber security @ tcs\n\n'},
     {t:'muted', s:'$ '}, {t:'cy', s:'open terminal_'}
   ];
   function typeHero(){
@@ -230,10 +230,10 @@
   var commands = {
     help: function(){ return "Commands: help, whoami, about, skills, projects, experience, contact, clear\nFilesystem: ls, pwd, cd <dir>, cat <file>, mkdir <dir>, touch <file>, rm [-r] <name>, vim <file>"; },
     whoami: function(){ return "harsh-vishwakarma — cybersecurity enthusiast & developer"; },
-    about: function(){ return "DevOps Engineer – Cyber Security @ TCS. B.Sc. Computer Science (2025, CGPA: 8.1). Specialized in enterprise DAST, Veracode, and application security validation."; },
+    about: function(){ return "Assistant Systems Engineer – Cyber Security @ TCS. B.Sc. Computer Science (2025, CGPA: 8.1). Specialized in enterprise DAST, Veracode, and application security validation."; },
     skills: function(){ return "Cybersecurity: Application Security, Ethical Hacking, Penetration Testing, API Security Testing, Vulnerability Assessment, Network Security, DAST, SAST\nSecurity Tools: Burp Suite, Metasploit, Wireshark, Nmap, OWASP ZAP, FFUF, Amass, Subfinder, Veracode\nProgramming: Python, Bash, SQL, HTML, CSS, JavaScript\nFrameworks: Flask, Bootstrap, Selenium, MySQL, Firebase\nDevOps & Infra: Git, CI/CD, Linux, Cloud Security"; },
     projects: function(){ return "1) VirusGuard — Flask + MySQL + VirusTotal API + Llama 3 (Live: https://virusguard.up.railway.app/)\n2) HarshOS (0.1.0-alpha) — interactive browser desktop OS in React + TypeScript (Live: https://h4r5787.github.io/HarshOS_0.1.0-alpha/)\n3) StudyMate — offline AI study assistant (TensorFlow Lite)\n4) Listen Together — real-time synced music rooms (React + Socket.IO + PostgreSQL + Redis, Live: https://flga.up.railway.app/)\n5) AI social media publishing pipeline (Gemini API + platform APIs)\n6) mini_os.py — Python OS simulator (round-robin scheduler)\nType 'open projects' to view the full section, or 'cd projects' to browse them here."; },
-    experience: function(){ return "DevOps Engineer – Cyber Security @ TCS (Dec 2025–Present) · Cybersecurity Intern @ Acmegrade (Jan–Mar 2024) · B.Sc. Computer Science, Shankar Narayan College (2022–2025) · TryHackMe CTF practice · Accelerate Development with Antigravity (Google Cloud Security) · Ethical Hacker (Cisco) · Google AI Essentials V1 (Coursera) · Google Cybersecurity Professional Certificate V2 · Top 100, TCS HackQuest Season 9"; },
+    experience: function(){ return "Assistant Systems Engineer – Cyber Security @ TCS (Dec 2025–Present) · Cybersecurity Intern @ Acmegrade (Jan–Mar 2024) · B.Sc. Computer Science, Shankar Narayan College (2022–2025) · TryHackMe CTF practice · Accelerate Development with Antigravity (Google Cloud Security) · Ethical Hacker (Cisco) · Google AI Essentials V1 (Coursera) · Google Cybersecurity Professional Certificate V2 · Top 100, TCS HackQuest Season 9"; },
     contact: function(){ return "Email: vishwakarma.harsh.office@gmail.com\nGitHub: github.com/H4R5787\nLinkedIn: linkedin.com/in/harsh-vishwakarma-b88ab4410"; },
     clear: function(){ termOut.innerHTML=''; return null; }
   };
@@ -242,9 +242,9 @@
   var vfs = {
     type: 'dir',
     children: {
-      'about.txt': { type:'file', content:"DevOps Engineer – Cyber Security at Tata Consultancy Services (TCS).\nEducation: B.Sc. Computer Science (Graduated 2025, CGPA: 8.1).\nFocused on enterprise DAST, Veracode platform onboarding, and application security for banking & financial systems." },
+      'about.txt': { type:'file', content:"Assistant Systems Engineer – Cyber Security at Tata Consultancy Services (TCS).\nEducation: B.Sc. Computer Science (Graduated 2025, CGPA: 8.1).\nFocused on enterprise DAST, Veracode platform onboarding, and application security for banking & financial systems." },
       'skills.txt': { type:'file', content:"[Cybersecurity]\nApplication Security · Ethical Hacking · Penetration Testing · API Security · Vulnerability Assessment · Network Security · DAST · SAST\n\n[Security Tools]\nBurp Suite · Metasploit · Wireshark · Nmap · OWASP ZAP · FFUF · Amass · Subfinder · Veracode\n\n[Programming & Dev]\nPython · Bash · SQL · HTML · CSS · JavaScript\n\n[Frameworks & Tech]\nFlask · Bootstrap · Selenium · MySQL · Firebase\n\n[DevOps & Infrastructure]\nGit · CI/CD · Linux · Cloud Security" },
-      'experience.txt': { type:'file', content:"DevOps Engineer – Cyber Security, TCS (Dec 2025–Present)\nCybersecurity Intern, Acmegrade (Jan–Mar 2024)\nB.Sc. Computer Science, Shankar Narayan College of Arts & Commerce (2022–2025)\nTop 100, TCS HackQuest Season 9" },
+      'experience.txt': { type:'file', content:"Assistant Systems Engineer – Cyber Security, TCS (Dec 2025–Present)\nCybersecurity Intern, Acmegrade (Jan–Mar 2024)\nB.Sc. Computer Science, Shankar Narayan College of Arts & Commerce (2022–2025)\nTop 100, TCS HackQuest Season 9" },
       'contact.txt': { type:'file', content:"vishwakarma.harsh.office@gmail.com\ngithub.com/H4R5787\nlinkedin.com/in/harsh-vishwakarma-b88ab4410" },
       'resume.pdf': { type:'file', content:"[binary file — email me for a current copy: vishwakarma.harsh.office@gmail.com]" },
       'projects': {
