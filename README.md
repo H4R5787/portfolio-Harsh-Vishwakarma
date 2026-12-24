@@ -247,7 +247,7 @@ The terminal subsystem operates as a sandboxed REPL (Read-Eval-Print Loop) backe
 │   ├── studymate.txt
 │   ├── listen-together.txt
 │   ├── social-pipeline.txt
-│   └── mini_os.txt
+│   └── campus3d-atlas.txt
 └── certifications/
     ├── antigravity.txt
     ├── ethical-hacker.txt
